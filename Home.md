@@ -1,2 +1,2 @@
-* [Configuración](Configuracíon)
+* [Configuración](Configuración)
 * [Uso](uso)
